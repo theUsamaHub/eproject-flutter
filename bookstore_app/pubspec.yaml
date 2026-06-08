@@ -1,0 +1,41 @@
+name: bookstore_app
+description: A Flutter e-commerce app for books.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  google_fonts: ^6.1.0
+  flutter_rating_bar: ^4.0.1
+  carousel_slider: ^4.2.1
+  smooth_page_indicator: ^1.1.0
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+  badges: ^3.1.2
+  flutter_svg: ^2.0.9
+  intl: ^0.19.0
+  share_plus: ^7.2.1
+  fl_chart: ^0.66.2
+  equatable: ^2.0.5
+  connectivity_plus: ^5.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/books/
+    - assets/images/authors/
+    - assets/images/banners/
+    - assets/images/genres/
+    - assets/images/users/
+    - assets/images/logo/
+    - assets/lottie/
